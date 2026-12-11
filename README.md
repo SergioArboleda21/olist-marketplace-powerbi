@@ -2,7 +2,7 @@
 
 An end-to-end Business Intelligence and SQL analytics project examining marketplace growth, order fulfillment SLAs, merchant and geographic concentration, individual seller performance, customer retention, payment mix, and low-review drivers across the [Brazilian E-Commerce Public Dataset by Olist on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (2016–2018).
 
-> **Interactive Report:** [Download the Power BI Report (.pbix)]([https://github.com/SergioArboleda21/olist-marketplace-powerbi/releases/download/v1.0/your-file-name.pbix](https://github.com/SergioArboleda21/olist-marketplace-powerbi/releases/download/v1.0/project.pbix))
+> **Interactive Report:** [Download the Power BI Report (.pbix)](https://github.com/SergioArboleda21/olist-marketplace-powerbi/releases/download/v1.0/project.pbix)
 
 ---
 
