@@ -34,31 +34,31 @@ An end-to-end Business Intelligence and SQL analytics project examining marketpl
 * **Question:** How has Olist grown in revenue and order volume over time, how reliably do purchased orders convert into completed deliveries, and what is the baseline level of delivery punctuality, satisfaction, and repeat buying?
 * **Answer:** Between 2016 and 2018, Olist generated **$13.49M in Realized GMV** across **96K Delivered Orders**, peaking in November 2017 (~$1.0M / ~7.5K orders) before stabilizing around $0.85M–$1.0M per month in 2018. Almost all purchased orders convert to `delivered` status (~3% combined drop-off across `shipped`, `canceled`, and `unavailable`), achieving **93.2% On-Time Delivery** and a **4.09 / 5.0 Avg Review Score**, while growth relies heavily on new buyer acquisition given a **3.1% Repeat Customer Rate**.
 
-![Executive Overview](images/01_executive_overview.png)
+![Executive Overview](Screenshot%202026-12-10%20193606.png)
 
 ### 2. Operations & SLA Diagnostics — Fulfillment Bottlenecks & Late-Delivery Impact
 * **Question:** Where do delays occur across the fulfillment stages, how much do late deliveries hurt review scores, and which state-to-state shipping corridors fail most often?
 * **Answer:** **Carrier transit (9.33 days)** accounts for roughly 71% of total fulfillment time compared to **0.43 days** for payment approval and **3.29 days** for seller dispatch. While **93.23% (89.94K)** of delivered orders arrive on time with a **4.29** average review score, the **6.77% (6.53K)** that arrive late drop to **2.27**—a **2.02-point satisfaction penalty**—with acute SLA failures concentrated on specific interstate corridors such as `MA -> AL` (`25.0%` on-time) and `MS -> BA` (`33.3%`).
 
-![Operations & SLA Diagnostics](images/02_operations_sla.png)
+![Operations & SLA Diagnostics](Screenshot%202026-12-10%20193621.png)
 
 ### 3. Categories & Seller Concentration — Revenue Drivers & Supply Risk
 * **Question:** Which product categories and merchant states generate the most GMV, how heavily does the marketplace depend on top regions like São Paulo, and which high-revenue sellers show warning signs in ratings or on-time delivery?
 * **Answer:** Revenue is led by **`health_beauty` (~$1.25M)**, **`watches_gifts` (~$1.20M)**, **`bed_bath_table` (~$1.04M)**, **`sports_leisure` (~$0.98M)**, and **`computers_accessories` (~$0.91M)**, with freight representing **14.2%** of GMV. Supply is heavily concentrated in **São Paulo (`SP`)**, which generates **$6.7M (64.4% of total GMV)** across **3,095 active sellers**, while merchant comparisons reveal quality divergence among top-revenue accounts—for example, top-3 seller `7c67e144...` ($186.3K GMV) averages only **3.49** stars compared to peers above **4.20**.
 
-![Categories & Seller Concentration](images/03_categories_sellers.png)
+![Categories & Seller Concentration](Screenshot%202026-12-10%20193632.png)
 
 ### 4. Seller Audit — Individual Merchant Root-Cause Investigation
 * **Question:** For a specific merchant of interest, what is their exact sales volume, dispatch speed, on-time rate, star-rating breakdown, and order-by-order history?
 * **Answer:** Drilling into an underperforming top merchant (`7c67e144...` in Itaquaquecetuba, SP) shows **$186.31K in Realized GMV** across **967 Delivered Orders** and a **3.49 Avg Review Score**. Although **Corridor On-Time %** sits at **90.8%** due to conservative carrier delivery windows, **Seller Avg Dispatch Days** averages **12.18 days** (nearly 4x slower than the 3.29-day marketplace average), resulting in a polarized rating profile where ~25% of orders receive 1–2 stars (~190 one-star and ~55 two-star reviews).
 
-![Seller Audit](images/04_seller_audit.png)
+![Seller Audit](Screenshot%202026-12-10%20193642.png)
 
 ### 5. Customer Retention & Payments — Loyalty, Payment Mix & Low-Review Drivers
 * **Question:** How many customers come back to buy again, which payment methods drive spending, and what categories and delivery outcomes explain low (1–2 star) reviews?
 * **Answer:** Out of **96,096 unique buyers**, **96.99% (93.21K)** are one-time buyers and **3.01% (2.89K)** are repeat buyers (**3.1% Repeat Customer Rate**, **1.03 orders per unique customer**). Across **$16.01M in total payments**, **`credit_card` ($12.5M)** and **`boleto` ($2.9M)** account for over 96% of volume, while **14,598 low-review item orders** cluster in **`bed_bath_table` (1,653)**, **`health_beauty` (1,175)**, and **`furniture_decor` (1,115)**—with **66.7% (1,103)** of `bed_bath_table`'s low ratings occurring on **On-Time** deliveries rather than late shipments.
 
-![Customer Retention & Payments](images/05_retention_payments.png)
+![Customer Retention & Payments](Screenshot%202026-12-10%20193650.png)
 
 ---
 
